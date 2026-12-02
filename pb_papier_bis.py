@@ -59,6 +59,7 @@ def extraire_donnees_etudiant(num_etudiant):
     nb_bandes = len(noms)
     prix_vente = table_fig3[num_etudiant % 3][:nb_bandes]
 
+    
     return {
         "largeur_rouleau": table_fig1[num_etudiant % 5],
         "noms": noms,
